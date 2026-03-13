@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Ibrahim Nasywa</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="navbar__logo">
+  <i class="fa-solid fa-code logo-icon"></i>
+  <span class="logo-text">Baim<span class="dot">.id</span></span>
+</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="darkToggle" class="dark-btn">🌙</button>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="image-wrapper">
+          <img src="baimm.jpeg" alt="Foto Ibrahim" class="profile-img" />
+        </div>
+        <div class="badge">Available for Work</div>
+        <h1 class="hero-title">
+          Halo, saya
+          <span class="accent">Ibrahim Nasywa</span>
+        </h1>
+        <h2 class="hero-subtitle">Web Developer</h2>
+        <p class="hero-desc">
+          Saya seorang mahasiswa yang sedang belajar pemrograman web. Saya memiliki
+          semangat untuk terus belajar dan mengembangkan keterampilan saya di bidang
+          ini. Saya percaya bahwa dengan kerja keras dan dedikasi, saya dapat
+          mencapai tujuan saya sebagai seorang web developer yang handal.
+        </p>
+        <div class="btn-group">
+          <a href="#portfolio" class="btn-primary">Lihat Portofolio</a>
+          <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section" id="skills">
+      <h2 class="section-title">Keahlian Saya</h2>
+
+      <p style="margin-top: -30px; margin-bottom: 40px; color: #010508; font-size: 1.1rem">
+        Teknologi yang saya kuasai
+      </p>
+
+      <div class="skills__grid">
+        <div class="skill-card">
+          <div class="icon">📄</div>
+          <h3>HTML5</h3>
+          <h2 class="skill-number" data-target="90">0%</h2>
+          <p>Belajar menyusun kerangka halaman web agar rapi dan mudah dibaca oleh browser.</p>
+        </div>
+        <div class="skill-card">
+          <div class="icon">🎨</div>
+          <h3>CSS3</h3>
+          <h2 class="skill-number" data-target="85">0%</h2>
+          <p>Mencoba berbagai warna, font, dan layout untuk tampilan web yang estetik.</p>
+        </div>
+        <div class="skill-card">
+          <div class="icon">🚀</div>
+          <h3>JavaScript</h3>
+           <h2 class="skill-number" data-target="70">0%</h2>
+          <p>Mulai mengenal logika pemrograman agar website bisa merespons pengguna.</p>
+        </div>
+        <div class="skill-card">
+          <div class="icon">⚙️</div>
+          <h3>GitHub</h3>
+          <h2 class="skill-number" data-target="75">0%</h2>
+          <p>Menggunakan Github untuk menyimpan folder project kuliah secara online.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-section" id="portfolio">
+      <h2 class="section-title">Project Saya</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="ss web.jpg" alt="P1" /></div>
+          <div class="portfolio-info">
+            <h3>Membuat Website Laundry
+            </h3>
+            <p>
+              Membuat Website Laundry dengan HTML, CSS, dan JavaScript.
+            </p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="baimmm.png" alt="P2" /></div>
+          <div class="portfolio-info">
+            <h3>Java GUI Application</h3>
+            <p>
+              Tampilan Java GUI yang saya buat dan kembangkan semuanya menggunakan VS Code sebagai
+              editor utamanya .
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2 class="contact-title">Contact Saya</h2>
+      <div class="message-box">
+        <form>
+          <div class="form-group">
+            <label>
+              <i class="fa-solid fa-user"></i>
+              Nama
+            </label>
+            <input type="text" placeholder="Masukkan nama kamu" required />
+          </div>
+          <div class="form-group">
+            <label>
+              <i class="fa-solid fa-paper-plane"></i>
+              Email
+            </label>
+            <input type="email" placeholder="Alamat email kamu" required />
+          </div>
+          <div class="form-group">
+            <label>
+              <i class="fa-solid fa-comment-dots"></i>
+              Pesan
+            </label>
+            <textarea placeholder="Tulis pesan untuk Ibrahim..." rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn-send">Kirim Pesan</button>
+        </form>
+      </div>
+
+      <div class="contact-row">
+        <a href="https://instagram.com/Ibrahim_nasywa" class="contact-item instagram" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+          <span>Ibrahim_nasywa</span>
+        </a>
+        <a href="https://wa.me/6281275308284" class="contact-item whatsapp" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+        <a href="mailto:ibrahimnasywa06@gmail.com" class="contact-item email">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
+        </a>
+        <a href="#" class="contact-item github">
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
+        </a>
+        <div class="contact-item address">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Binjai</span>
+        </div>
+      </div>
+  <section class="stats-section">
+  <div class="stats-container">
+
+    <div class="stat">
+      <h2 class="counter" data-target="10">0</h2>
+      <p>Project</p>
+    </div>
+
+    <div class="stat">
+      <h2 class="counter" data-target="4">0</h2>
+      <p>Skills</p>
+    </div>
+
+    <div class="stat">
+      <h2 class="counter" data-target="1">0</h2>
+      <p>Year Learning</p>
+    </div>
+
+  </div>
+</section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Dibuat dengan sepenuh hati oleh Ibrahim Nasywa ✨</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
